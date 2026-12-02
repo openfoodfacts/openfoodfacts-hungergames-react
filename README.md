@@ -1,5 +1,9 @@
 # Hunger Game: One click categorizer for Open Food Facts
 
+> [!WARNING]  
+> We are now focused on https://github.com/openfoodfacts/hunger-games which is the sucessor to this legacy version of Hunger Games
+
+
 ## Requirements:
 
 - [Node](https://nodejs.org)
